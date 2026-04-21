@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<normativa>
+    <centros>
+        <centro id="C01" activo="true">
+            <!-- falta <nombre> -->
+        </centro>
+    </centros>
+
+    <residuos>
+        <residuo id="R01" activo="true" unidad="kg">
+            <nombre>Plástico</nombre>
+            <puntosPorUnidad>2.50</puntosPorUnidad>
+        </residuo>
+    </residuos>
+</normativa>

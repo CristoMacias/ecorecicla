@@ -1,0 +1,12 @@
+{
+  "entregas": [
+    {
+      "idEntrega": "E-0008",
+      "fechaHora": "2026-01-10T17:00:00",
+      "idUsuario": "U107",
+      "idCentro": "C01",
+      "canal": "APP",
+      "items": []
+    }
+  ]
+}

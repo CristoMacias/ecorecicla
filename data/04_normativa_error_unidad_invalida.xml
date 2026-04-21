@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<normativa>
+    <centros>
+        <centro id="C01" activo="true">
+            <nombre>Centro Norte</nombre>
+        </centro>
+    </centros>
+
+    <residuos>
+        <residuo id="R99" activo="true" unidad="litros">
+            <nombre>Aceite</nombre>
+            <puntosPorUnidad>1.00</puntosPorUnidad>
+        </residuo>
+    </residuos>
+</normativa>

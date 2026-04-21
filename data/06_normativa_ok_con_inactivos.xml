@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<normativa>
+    <centros>
+        <centro id="C01" activo="true">
+            <nombre>Centro Norte</nombre>
+        </centro>
+        <centro id="C03" activo="false">
+            <nombre>Centro Cerrado</nombre>
+        </centro>
+    </centros>
+
+    <residuos>
+        <residuo id="R01" activo="true" unidad="kg">
+            <nombre>Plástico</nombre>
+            <puntosPorUnidad>2.50</puntosPorUnidad>
+        </residuo>
+        <residuo id="R04" activo="false" unidad="ud">
+            <nombre>Electrónica pequeña</nombre>
+            <puntosPorUnidad>10.00</puntosPorUnidad>
+        </residuo>
+    </residuos>
+</normativa>

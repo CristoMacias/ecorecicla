@@ -1,0 +1,14 @@
+{
+  "entregas": [
+    {
+      "idEntrega": "E-0001",
+      "fechaHora": "2026-01-11T10:00:00",
+      "idUsuario": "U999",
+      "idCentro": "C01",
+      "canal": "APP",
+      "items": [
+        { "idResiduo": "R01", "cantidad": 1.00 }
+      ]
+    }
+  ]
+}

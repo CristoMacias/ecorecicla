@@ -1,0 +1,14 @@
+{
+  "entregas": [
+    {
+      "idEntrega": "E-0003",
+      "fechaHora": "2026-01-10T12:00:00",
+      "idUsuario": "U102",
+      "idCentro": "C03",
+      "canal": "OPERADOR",
+      "items": [
+        { "idResiduo": "R01", "cantidad": 1.50 }
+      ]
+    }
+  ]
+}

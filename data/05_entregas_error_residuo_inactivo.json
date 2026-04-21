@@ -1,0 +1,14 @@
+{
+  "entregas": [
+    {
+      "idEntrega": "E-0005",
+      "fechaHora": "2026-01-10T14:00:00",
+      "idUsuario": "U104",
+      "idCentro": "C01",
+      "canal": "KIOSKO",
+      "items": [
+        { "idResiduo": "R04", "cantidad": 1 }
+      ]
+    }
+  ]
+}

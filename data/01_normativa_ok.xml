@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<normativa>
+    <centros>
+        <centro id="C01" activo="true">
+            <nombre>Centro Norte</nombre>
+        </centro>
+        <centro id="C02" activo="true">
+            <nombre>Centro Sur</nombre>
+        </centro>
+    </centros>
+
+    <residuos>
+        <residuo id="R01" activo="true" unidad="kg">
+            <nombre>Plástico</nombre>
+            <puntosPorUnidad>2.50</puntosPorUnidad>
+        </residuo>
+        <residuo id="R02" activo="true" unidad="kg">
+            <nombre>Papel</nombre>
+            <puntosPorUnidad>1.20</puntosPorUnidad>
+        </residuo>
+        <residuo id="R03" activo="true" unidad="ud">
+            <nombre>Pilas</nombre>
+            <puntosPorUnidad>5.00</puntosPorUnidad>
+        </residuo>
+    </residuos>
+</normativa>
